@@ -1,4 +1,8 @@
 hello
 hi
 lin3
+<<<<<<< HEAD
 helo
+=======
+hi
+>>>>>>> feature-branch
